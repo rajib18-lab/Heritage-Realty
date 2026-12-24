@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Heritage Realty | Property in Kolkata</title>
+    <meta name="description" content="Explore homes, rentals and commercial property across Kolkata with personal guidance from Heritage Realty." />
+    <meta property="og:title" content="Heritage Realty | Property in Kolkata" />
+    <meta property="og:description" content="Explore homes, rentals and commercial property across Kolkata with personal guidance from Heritage Realty." />
+    <meta property="og:type" content="website" />
+
+    <!-- Preconnect for faster font loading -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <!-- Headings: Playfair Display | Body/UI: Inter -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      .site-loader {
+        position: fixed;
+        inset: 0;
+        z-index: 100;
+        display: grid;
+        place-items: center;
+        background: #F8F6F1;
+        opacity: 1;
+        transition: opacity 650ms cubic-bezier(0.22, 1, 0.36, 1);
+      }
+
+      .site-loader--ready {
+        opacity: 0;
+        pointer-events: none;
+      }
+
+      .site-loader__content {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 24px;
+        text-align: center;
+      }
+
+      .site-loader__mark {
+        width: 44px;
+        height: 44px;
+        margin-bottom: 20px;
+        stroke: #B89452;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 1.5;
+      }
+
+      .site-loader__name {
+        margin: 0;
+        color: #171717;
+        font-family: "Playfair Display", Georgia, serif;
+        font-size: 1.5rem;
+        font-weight: 600;
+        line-height: 1.2;
+      }
+
+      .site-loader__name span {
+        color: #B89452;
+      }
+
+      .site-loader__tagline {
+        margin: 8px 0 22px;
+        color: #666666;
+        font-family: Inter, Arial, sans-serif;
+        font-size: 0.6875rem;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+      }
+
+      .site-loader__rule {
+        width: 48px;
+        height: 1px;
+        background: #B89452;
+        transform-origin: left;
+        animation: site-loader-reveal 900ms ease-in-out infinite alternate;
+      }
+
+      @keyframes site-loader-reveal {
+        from { transform: scaleX(0.35); opacity: 0.55; }
+        to { transform: scaleX(1); opacity: 1; }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .site-loader,
+        .site-loader__rule {
+          transition: none;
+          animation: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="site-loader" class="site-loader" role="status" aria-label="Loading Heritage Realty">
+      <div class="site-loader__content">
+        <svg class="site-loader__mark" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <path d="M7 22.5 24 9l17 13.5" />
+          <path d="M13 20v19h22V20M20 39V27h8v12" />
+        </svg>
+        <p class="site-loader__name">Heritage <span>Realty</span></p>
+        <p class="site-loader__tagline">A considered way home</p>
+        <span class="site-loader__rule" aria-hidden="true"></span>
+      </div>
+    </div>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
