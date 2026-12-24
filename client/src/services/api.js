@@ -41,8 +41,16 @@ export async function adminLogin(credentials) {
   return result.data
 }
 
-export function getCurrentAdmin() {
-  return request('/auth/me').then((result) => result.data)
+export async function getCurrentAdmin() {
+  try {
+    const result = await request('/auth/me')
+    return result.data
+  } catch (error) {
+    if (error.status === 401) {
+      return null
+    }
+    throw error
+  }
 }
 
 export async function adminLogout() {
